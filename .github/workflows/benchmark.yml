@@ -28,7 +28,7 @@ jobs:
 
       - run: rustup install stable
 
-      - uses: bencherdev/bencher@a39a1f4fb7d2a0bffcfc2d4d044852072ce98358
+      - uses: bencherdev/bencher@693dc16a2251beed8abc942650cf1d58e5892b05
 
       - if: ${{ env.BENCHER_API_TOKEN != '' }}
         run: |
